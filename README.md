@@ -1,0 +1,1 @@
+LiteCut Studio is a lightweight video editor for Windows. Add your clips, images and audio to a timeline, add text and color effects, and export to MP4 or WebM in up to 1080p60 with no watermark. It comes in two versions, one that runs on Chrome or Edge and one that runs on Firefox or LibreWolf.
